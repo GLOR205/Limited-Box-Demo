@@ -2,7 +2,7 @@
 
 **One-line description:** `LimitedBox` gives a child a maximum width/height to size
 itself against, but *only* when the parent hands it unbounded constraints
-(e.g. inside a scrolling `ListView`) — otherwise it's ignored entirely.
+(e.g. inside a scrolling `ListView`)  otherwise it's ignored entirely.
 
 ## Real-world use case
 
@@ -24,8 +24,8 @@ flutter run
 | Property    | Default (in this app) | What it changes on screen |
 |-------------|------------------------|----------------------------|
 | `maxWidth`  | 100                     | Caps how wide the avatar/card can grow inside the unbounded ListView row. |
-| `maxHeight` | 100                     | Caps how tall the avatar/card can grow — visible as the story row height changes. |
-| `child`     | `CircleAvatar`          | Swaps the content being sized — shows LimitedBox works the same regardless of what's inside it. |
+| `maxHeight` | 100                     | Caps how tall the avatar/card can grow visible as the story row height changes. |
+| `child`     | `CircleAvatar`          | Swaps the content being sized shows LimitedBox works the same regardless of what's inside it. |
 
 Use the sliders and switch in the app to change each property live and see
 the effect immediately.
